@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+.venv/
+
+# Build output
+dist/
+
+# Python cache
+__pycache__/
+*.py[cod]
+backend/__pycache__/
+
+# Logs and local runtime output
+*.log
+*.err.log
+api-detect-response.json
+
+# Local editor/tool state
+.idea/
+.vscode/
+.playwright-mcp/
+.tools/
+
+# Local tunnel/runtime files
+localtunnel*.log
+preview-tunnel*.log
+tunnelmole*.log
+
+# Environment files
+.env
+.env.*
+!.env.backend.example
+!.env.production.example
